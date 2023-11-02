@@ -15,7 +15,7 @@ Materi selengkapnya dapat diakses lewat sidebar Pages 👉
 | 5         | Neural Networks for Binary Classification |
 | 6         | Neural Networks for Image Recognition     |
 | 7         | Convolutional Neural Networks             |
-| 8         | Midterm Exam (Kaggle, take home)          |
+| 8         | Midterm Exam                              |
 | 9         | Decision Trees                            |
 | 10        | K-Means Clustering                        |
 | 11        | Recommendation Systems                    |
