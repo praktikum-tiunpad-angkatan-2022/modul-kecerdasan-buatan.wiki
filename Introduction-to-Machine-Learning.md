@@ -1,11 +1,21 @@
 ## Daftar Isi
 
-## What Is Machine Learning?
+## Sejarah *Machine Learning*
+Arthur Samuel adalah seorang penulis program permainan checker pada tahun 1950-an. Menariknya, Samuel sendiri tidak mahir bermain checker. Ia membuat komputer berlatih melawan dirinya sendiri dalam puluhan ribu permainan. Program checker tersebut belajar dari hasil observasinya terhadap posisi-posisi yang menguntungkan atau merugikan dalam permainan. Dengan demikian, program itu dapat memilih posisi yang baik dan menghindari posisi yang buruk. Berkat konsistensi komputer dalam berlatih, program checker tersebut semakin meningkat kemampuannya, pada akhirnya melebihi keahlian Samuel dalam bermain checker.
 <div align="center">
   <img src="https://static.wixstatic.com/media/65dee3_b98aef4ddf4243bca3c95e288e1825aa~mv2.png/v1/fill/w_640,h_394,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/65dee3_b98aef4ddf4243bca3c95e288e1825aa~mv2.png" />
 </div> <br>
-"Field of study that gives computers the ability to learn without being explicitly programmed"  
+<div align="center">
+<em>"Programming computers to learn from experience should eventually eliminate the need for much of this detailed programming effort."</em>  
 
 \- Arthur Samuel 1959
+</div>
 
-Samuel's claim to fame was that back in the 1950s, he wrote a checkers playing program. The amazing thing about this program was that Arthur Samuel himself wasn't a very good checkers player. What he did was he had programmed the computer to play maybe tens of thousands of games against itself. By watching what social support positions tend to lead to wins and what positions tend to lead to losses the checkers plane program learned over time what are good or bad suport positions by trying to get a good and avoid bad positions, this program learned to get better and better at playing checkers because the computer had the patience to play tens of thousands of games against itself. It was able to get so much checkers playing experience that eventually it became a better checkers player than also, Samuel himself
+## Pembagian Algoritma *Machine Learning*
+Machine learning, berdasarkan tipe algoritmanya dibagi menjadi 4 tipe:
+1. *Supervised Learning*
+2. *Unsupervised Learning*
+3. *Semi-Supervised Learning*
+4. *Reinforcement Learning*
+
+## *Supervised Learning*
